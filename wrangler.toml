@@ -1,0 +1,5 @@
+# fitco-link: short link https://fitco.jsho27.workers.dev  (Cloudflare deploys this repo itself)
+name = "fitco"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+workers_dev = true
