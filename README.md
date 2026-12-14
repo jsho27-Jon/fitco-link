@@ -17,3 +17,5 @@ This is Jonathan's short link: **https://fitco.jsho27.workers.dev**. It opens hi
 
 ## Changing where it goes
 Edit `DESTINATION` in `worker.js` in GitHub and commit. The short link stays the same.
+
+Connected to the Cloudflare Worker `fitco` on Dec 14, 2026 — the Worker builds and deploys from this repo.
